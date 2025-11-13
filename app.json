@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Sky Chart",
+    "slug": "sky-chart-expo",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#071033"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.murungibenson.skychart",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#071033"
+      }
+    },
+    "description": "Chat app for private and group conversations up to 60 users",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ]
+  }
+}
